@@ -1,5 +1,21 @@
 {
-  "banned_words": ["gift", "shipping", "best seller", "top quality", "guaranteed"],
-  "youth_restricted": ["alcohol", "beer", "wine", "smoke", "weed", "sexy"],
-  "high_risk_brands": ["disney", "marvel", "nike", "adidas"]
+  "banned_words": [
+    "gift", "shipping", "best seller", "top quality", "guaranteed", "premium", "t-shirt", "official", "original",
+    "tiktok", "instagram", "facebook", "snapchat", "pinterest", "viral", "trending",
+    "antimicrobial", "anti-bacterial", "antibacterial", "virus", "repellent", "sanitize", "sanitizer", "disinfectant",
+    "germs", "non-toxic", "non-toxic", "mold-resistant", "fungus", "pesticide", "insecticide",
+    "cure", "heals", "remedy", "treatment", "weight loss", "obesity", "cancer", "diabetes", "anxiety", "stress", "adhd",
+    "depression", "inflammation", "anti-inflammatory", "fda-approved", "fda", "medical grade",
+    "100% natural", "100% satisfaction", "guarantee", "warranty", "free", "bonus", "affordable", "cheap"
+  ],
+  "youth_restricted": [
+    "alcohol", "beer", "wine", "whiskey", "vodka", "cocktail", "pub", "bar", "casino", "gambling",
+    "sexy", "naughty", "death", "kill", "horror", "bloody", "violence", "weed", "smoke", "marijuana", "cbd",
+    "profanity", "swear", "curse", "adult humor", "provocative"
+  ],
+  "high_risk_brands": [
+    "disney", "marvel", "nike", "adidas", "star wars", "pokemon", "nintendo", "lego", "netflix", "apple", "iphone",
+    "barbie", "mattel", "harry potter", "warner bros", "taylor swift", "celebrity", "nfl", "nba", "mlb"
+  ],
+  "restricted_symbols": ["!", "$", "?", "_", "{", "}", "^", "¬", "¦", "~", "#", "<", ">", "*", "©", "®"]
 }
