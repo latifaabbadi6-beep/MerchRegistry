@@ -1,0 +1,5 @@
+{
+  "banned_words": ["gift", "shipping", "best seller", "top quality", "guaranteed"],
+  "youth_restricted": ["alcohol", "beer", "wine", "smoke", "weed", "sexy"],
+  "high_risk_brands": ["disney", "marvel", "nike", "adidas"]
+}
